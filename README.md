@@ -1,6 +1,6 @@
 # MYSQL: BÁSICO AO INTERMEDIÁRIO
 
-> Aulas do Curso em Vídeo com total foco em MySQL e estudos durante os 3 anos da ETEC
+> Aprendizados Gerais sobre MySQL
 
 ---
 
@@ -14,3 +14,24 @@
 - **Mundo 6** Operação Essencial: SELECT
 - **Mundo 7** Modelo Relacional
 - **Mundo 8** JOIN: Inner Join, Left Join, Right Join e Full Join
+
+## Etapas do Aprendizado Téo Me Why
+
+- **Etapa 1** Revisão SELECT
+- **Etapa 2** FROM
+- **Etapa 3** WHERE
+- **Etapa 4** Novas Colunas
+- **Etapa 5** ORDER BY
+- **Etapa 6** CASE WHEN
+- **Etapa 7** COUNT
+- **Etapa 8** DISTINCT
+- **Etapa 9** Estatísticas
+- **Etapa 10** GROUP BY
+- **Etapa 11** HAVING
+- **Etapa 12** Cruzamento de Dados
+- **Etapa 13** JOINs
+- **Etapa 14** SubQueries
+- **Etapa 15** CTEs
+- **Etapa 16** Enumerando Linhas
+- **Etapa 17** Windows Functions
+- **Etapa 18** Projeto Final
