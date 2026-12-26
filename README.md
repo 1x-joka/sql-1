@@ -1,4 +1,4 @@
-# MYSQL: BÁSICO AO INTERMEDIÁRIO
+# MYSQL e PostgreSQL: BÁSICO AO INTERMEDIÁRIO
 
 > Aprendizados Gerais sobre MySQL
 
@@ -17,21 +17,11 @@
 
 ## Etapas do Aprendizado Téo Me Why
 
-- **Etapa 1** Revisão SELECT
-- **Etapa 2** FROM
-- **Etapa 3** WHERE
-- **Etapa 4** Novas Colunas
-- **Etapa 5** ORDER BY
-- **Etapa 6** CASE WHEN
-- **Etapa 7** COUNT
-- **Etapa 8** DISTINCT
-- **Etapa 9** Estatísticas
-- **Etapa 10** GROUP BY
-- **Etapa 11** HAVING
-- **Etapa 12** Cruzamento de Dados
-- **Etapa 13** JOINs
-- **Etapa 14** SubQueries
-- **Etapa 15** CTEs
-- **Etapa 16** Enumerando Linhas
-- **Etapa 17** Windows Functions
-- **Etapa 18** Projeto Final
+- **Etapa 1** Primeiras Consultas (DQL): SELECT, FROM, WHERE, CASE WHEN
+- **Etapa 2** Agregações: Funções de agregações, GROUP BY, ORDER BY, HAVING
+- **Etapa 3** JOINS: Left, Inner, Right
+- **Etapa 4** Cruzamento de Dados: UNIONs
+- **Etapa 5** SubQueries: CTEs
+- **Etapa 6** Windows Functions: OVER, PARTITION BY, LAG, LEAD, ROW_NUMBER
+- **Etapa 7** DDL: CREATE, DROP, TRUNCATE
+- **Etapa 8** DML: INSERT, DELETE UPDATE
