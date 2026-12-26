@@ -3,7 +3,7 @@
     Isso não modifica a entidade/tabela original, apenas calcula o que eu quero e me retorna em coluna
 
     ------- AS -------
-    Apelidando
+    - Apelidando
 */
 
 SELECT IdCliente, QtdePontos,

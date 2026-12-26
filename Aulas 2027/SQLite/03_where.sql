@@ -3,7 +3,7 @@
     Aspas duplas = referência a um campo/coluna/atributo (compara dois campos)
 
     ------- WHERE -------
-    Filtra as linhas
+    - Filtra as linhas
 */
 
 SELECT * FROM produtos
